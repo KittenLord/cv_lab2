@@ -4,6 +4,20 @@ import cv2
 
 import os
 
+BOUNDING_POLYGON = [
+    (270, 290),
+    (220, 340),
+    (200, 690),
+    (300, 690),
+    (560, 620),
+    (720, 600),
+    (800, 610),
+    (910, 580),
+    (750, 300),
+]
+PATH = "sample3.jpg"
+
+
 
 # BOUNDING_POLYGON = [
 #     (200, 400),
@@ -16,18 +30,18 @@ import os
 # PATH = "sample.jpg"
 
 
-BOUNDING_POLYGON = [
-    (270, 200),
-    (270, 650),
-    (750, 750),
-    (930, 670),
-    (880, 500),
-    (900, 350),
-]
-PATH = "sample2.jpg"
+# BOUNDING_POLYGON = [
+#     (270, 200),
+#     (270, 650),
+#     (750, 750),
+#     (930, 670),
+#     (880, 500),
+#     (900, 350),
+# ]
+# PATH = "sample2.jpg"
 
 
-def mask_red(src, hue_tolerance=20, sv_tolerance=220):
+def mask_red(src, hue_tolerance=20, sv_tolerance=180):
     plt.figure(figsize=(15, 6))
 
 
